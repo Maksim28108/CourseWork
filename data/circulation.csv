@@ -1,0 +1,5 @@
+isbn,copy_number,branch_name,member_email,staff_email,loan_date,due_date,return_date,loan_status,fine_amount,fine_paid,fine_paid_date
+9780451524935,2,Vilnius Central,ally.rybalka@example.com,a.kazlauskiene@library.lt,2026-05-01,2026-05-15,,open,,,
+9780553293357,1,Kaunas Branch,m.bilukha@example.com,m.novak@library.lt,2026-04-10,2026-04-24,2026-04-22,returned,,,
+9780132350884,1,Kaunas Branch,tom.b@example.com,m.novak@library.lt,2026-03-01,2026-03-15,,overdue,2.50,false,
+9785171234567,1,Vilnius Central,elena.k@example.com,a.kazlauskiene@library.lt,2026-06-01,2026-06-15,,open,,,

@@ -1,0 +1,5 @@
+loan_id,loan_date,return_date,status,isbn,member_email,staff_email,branch_name
+1,2026-05-01,,open,9780451524935,ally.rybalka@example.com,a.kazlauskiene@library.lt,Vilnius Central
+2,2026-04-10,2026-04-22,returned,9780553293357,m.bilukha@example.com,m.novak@library.lt,Kaunas Branch
+3,2026-03-01,,overdue,9780132350884,tom.b@example.com,m.novak@library.lt,Kaunas Branch
+4,2026-06-01,,open,9785171234567,elena.k@example.com,a.kazlauskiene@library.lt,Vilnius Central
